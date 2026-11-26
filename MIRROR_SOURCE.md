@@ -3,7 +3,7 @@
 This repository is generated from `loyal-labs/loyal-yield-routing`.
 
 - Source path: `web/apps/telegram`
-- Source commit: `cac19275624d03437d908fddc5eee92bd9895aac`
-- Generated at: `2026-11-19T19:48:11.471Z`
+- Source commit: `36aaccfca20881ea0710dce9b4c3e03296a337d9`
+- Generated at: `2026-11-26T13:08:28.249Z`
 
 Do not edit this repository directly. Changes should land in `loyal-yield-routing/web`.
